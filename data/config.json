@@ -3,5 +3,5 @@
   "algorithm": "AES-256-GCM",
   "kdf": "PBKDF2-SHA-256",
   "iterations": 600000,
-  "salt": "u48XpcEGbWJY4tNdZBVEqw=="
+  "salt": "dm+C5naJjtLNd3OsKpXfnw=="
 }

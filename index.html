@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <title>ORBIT FILES</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Orbit Files home">
+        <span class="brand-mark">O</span><span>ORBIT<span class="brand-light">FILES</span></span>
+      </a>
+      <span class="secure-label"><i></i> ENCRYPTED LIBRARY</span>
+    </header>
+
+    <section id="login-view" class="login-layout">
+      <div class="intro">
+        <div class="eyebrow"><span class="eyebrow-line"></span> PRIVATE FILE ACCESS</div>
+        <h1>Your files.<br><span>Your space.</span></h1>
+        <p class="intro-copy">A private library for the files that matter. Enter your access password to unlock the collection.</p>
+        <div class="feature-row">
+          <div class="feature-icon">◇</div><div><strong>Encrypted storage</strong><small>Files are encrypted before publishing.</small></div>
+        </div>
+        <div class="feature-row">
+          <div class="feature-icon">↗</div><div><strong>Simple downloads</strong><small>Unlock, find and download what you need.</small></div>
+        </div>
+      </div>
+      <section class="panel login-panel">
+        <div class="panel-orbit">◉</div>
+        <div class="eyebrow">WELCOME BACK</div>
+        <h2>Unlock your library</h2>
+        <p class="muted">Enter the shared access password to continue.</p>
+        <form id="login-form">
+          <label for="password">ACCESS PASSWORD</label>
+          <div class="input-wrap"><span>⌑</span><input id="password" type="password" autocomplete="current-password" placeholder="Enter your password" required></div>
+          <p id="login-error" class="error" role="alert"></p>
+          <button class="primary-button" type="submit"><span>Unlock library</span><b>→</b></button>
+        </form>
+        <div class="panel-foot"><span class="lock-icon">▣</span> Your password is used locally to decrypt the library.</div>
+      </section>
+    </section>
+
+    <section id="library-view" class="library-view hidden">
+      <div class="library-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> PRIVATE COLLECTION</div><h1>Your library<span class="heading-dot">.</span></h1><p class="muted">Your files are ready when you are.</p></div>
+        <button id="logout-button" class="ghost-button">Lock library <span>↗</span></button>
+      </div>
+      <div class="toolbar">
+        <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="Search your files..." aria-label="Search files"></div>
+        <div id="file-count" class="file-count">0 FILES</div>
+      </div>
+      <div id="file-grid" class="file-grid"></div>
+      <div id="empty-state" class="empty-state hidden"><div>◇</div><h3>No files found</h3><p>Try another search, or add files using your local admin tool.</p></div>
+      <p id="library-message" class="library-message"></p>
+    </section>
+    <footer><span>ORBIT FILES <span class="footer-muted">· PRIVATE FILE LIBRARY</span></span><span>BUILT FOR YOUR FILES</span></footer>
+  </main>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
